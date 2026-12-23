@@ -1,0 +1,16 @@
+name = "FMOD"
+author = "nullptr Studios"
+id = "com.nullptr.toast.fmod"
+namespace = "audio"
+version = [1, 0, 0]
+
+dependencies = []
+
+[Metadata]
+color = "Yellow"
+icon = "volume-2"
+description = "FMOD Studio implementation for Toast Engine"
+
+[Config]
+order = 0
+after_dependencies = false
